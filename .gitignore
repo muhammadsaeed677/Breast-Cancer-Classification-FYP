@@ -1,0 +1,27 @@
+# Ignore model weights and checkpoints
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.pth
+*.pt
+
+# Ignore datasets and archives
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
